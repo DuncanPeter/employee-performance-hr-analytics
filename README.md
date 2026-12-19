@@ -41,7 +41,7 @@ The project includes six visual analyses:
 - Attrition by Job Satisfaction
 - Average Monthly Income by Attrition Status
 - Attrition by Gender and Business Travel
-
+![Employee Performance and HR Analytics Dashboard](employee_hr_dashboard.png)
 ## Dataset
 IBM HR Analytics Employee Attrition & Performance dataset, containing 1,470 employee records and 35 columns.
 
